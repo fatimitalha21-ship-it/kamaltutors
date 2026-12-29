@@ -10,3 +10,4 @@
 @media(max-width:850px){.exercise{grid-template-columns:1fr}.links{font-size:16px;gap:18px}.intro,.dark{text-align:center}.dark p{margin:auto}.sitemap{justify-content:center}.grades a{padding:10px 14px}}
 @media(max-width:480px){.dark .actions,.intro .actions{flex-wrap:wrap}.pair{grid-template-columns:1fr}.sitemap{gap:15px}dialog{padding:18px}.exercise h3{font-size:21px}}
 @media print{header,footer,main>*:not(#planner),#print{display:none!important}#planner{width:100%;padding:0}.exercise{display:block}}
+dialog #area[hidden]{display:none}
